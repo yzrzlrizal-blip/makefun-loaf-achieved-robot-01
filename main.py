@@ -50,6 +50,7 @@ def loaf_main() -> int:
     payload = loaf_bytes()
     loaf_width, loaf_height = loaf_checked(payload)
     loaf_deliver(payload)
+    # Report dimensions for humans; the PNG bytes go out untouched.
     sys.stdout.write(f"loaf {loaf_width}x{loaf_height} {len(payload)}B\n")
     return 0
 
